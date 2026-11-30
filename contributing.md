@@ -8,15 +8,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/G8SKmnRKwnbZuk51A">
+<a href="https://share.google/qUflX7EsvZPQh9KZd">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_APP-14B8A6?style=for-the-badge&logo=khanacademy&logoColor=white&labelColor=0F766E" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/G8SKmnRKwnbZuk51A">
+<a href="https://share.google/qUflX7EsvZPQh9KZd">
   <img src="https://img.shields.io/badge/💻_GET_SOURCE-115E59?style=for-the-badge&logo=github&logoColor=white&labelColor=134E4A" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/G8SKmnRKwnbZuk51A">
+<a href="https://share.google/qUflX7EsvZPQh9KZd">
   <img src="https://img.shields.io/badge/📚_DOCUMENTATION-99F6E4?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=5EEAD4" height="50"/>
 </a>
 
@@ -222,7 +222,7 @@ Distributed under the **MIT License**. See [`LICENSE`](LICENSE) for details.
 
 <div align="center">
 
-<a href="https://share.google/G8SKmnRKwnbZuk51A">
+<a href="https://share.google/qUflX7EsvZPQh9KZd">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_APP-14B8A6?style=for-the-badge&logo=khanacademy&logoColor=white&labelColor=0F766E" height="55"/>
 </a>
 
